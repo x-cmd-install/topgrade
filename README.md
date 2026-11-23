@@ -26,13 +26,13 @@ Total: **15,511** lines of code across **56** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **6.7 / 10**
+Overall score: **7.4 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (4/10) — Found 9/19 approved changesets -- score normalized to 4
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v17.17.0` (2026-11-17)
-- **Last commit**: 2026-11-17
+- **Last commit**: 2026-11-23
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 4,828 · **Forks**: 308 · **Open issues**: 815 · **Contributors**: 327
+- **Stars**: 4,833 · **Forks**: 308 · **Open issues**: 816 · **Contributors**: 327
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 1349 · **Open PRs**: 27 · **Closed issues**: 637 · **Open issues**: 178 · **Commits**: 2544
+- **Releases**: 80 · **Merged PRs**: 1356 · **Open PRs**: 28 · **Closed issues**: 637 · **Open issues**: 179 · **Commits**: 2551
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-23 | 3 | 46 | 5 | 11 | 9 | 42 |
-| last60d | 2026-09-23 | 9 | 99 | 6 | 31 | 13 | 96 |
-| 90d | 2026-08-24 | 14 | 157 | 6 | 47 | 20 | 165 |
-| last180d | 2026-05-26 | 19 | 285 | 16 | 92 | 51 | 331 |
-| 360d | 2025-11-27 | 32 | 577 | 17 | 165 | 82 | 613 |
-| last720d | 2024-12-02 | 43 | 860 | 24 | 314 | 116 | 936 |
+| 30d | 2026-10-24 | 3 | 51 | 6 | 11 | 9 | 49 |
+| last60d | 2026-09-24 | 9 | 106 | 7 | 31 | 14 | 103 |
+| 90d | 2026-08-25 | 14 | 164 | 7 | 47 | 20 | 172 |
+| last180d | 2026-05-27 | 19 | 292 | 17 | 91 | 51 | 338 |
+| 360d | 2025-11-28 | 32 | 581 | 18 | 165 | 83 | 620 |
+| last720d | 2024-12-03 | 43 | 867 | 25 | 313 | 117 | 943 |
 
 ## Release assets
 
@@ -84,7 +84,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **102** distros on [repology.org](https://repology.org/project/topgrade). **18** are ✅ on the latest upstream release, **70** are ⚠️ on an older version.
+Reported by **102** distros on [repology.org](https://repology.org/project/topgrade). **19** are ✅ on the latest upstream release, **69** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -103,4 +103,4 @@ Install metadata for topgrade lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261122.yml` · 2026-11-22T08:26:13Z._
+_Snapshot: `data/card/261123.yml` · 2026-11-23T11:10:01Z._

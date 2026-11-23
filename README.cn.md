@@ -26,13 +26,13 @@ x install topgrade
 
 ## OpenSSF Scorecard 评分
 
-总评分: **6.7 / 10**
+总评分: **7.4 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (4/10) — Found 9/19 approved changesets -- score normalized to 4
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
 
@@ -42,27 +42,27 @@ x install topgrade
 ## 发布
 
 - **最新版本**: `v17.17.0` (2026-11-17)
-- **最近提交**: 2026-11-17
+- **最近提交**: 2026-11-23
 - **Release 含资产**: 13 个
 
 ## 流行度
 
-- **Star**: 4,828 · **Fork**: 308 · **开放 issue**: 815 · **贡献者**: 327
+- **Star**: 4,833 · **Fork**: 308 · **开放 issue**: 816 · **贡献者**: 327
 
 ## 累计统计
 
-- **发布数**: 80 · **已合并 PR**: 1349 · **开放 PR**: 27 · **已关闭 issue**: 637 · **开放 issue**: 178 · **提交数**: 2544
+- **发布数**: 80 · **已合并 PR**: 1356 · **开放 PR**: 28 · **已关闭 issue**: 637 · **开放 issue**: 179 · **提交数**: 2551
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-23 | 3 | 46 | 5 | 11 | 9 | 42 |
-| last60d | 2026-09-23 | 9 | 99 | 6 | 31 | 13 | 96 |
-| 90d | 2026-08-24 | 14 | 157 | 6 | 47 | 20 | 165 |
-| last180d | 2026-05-26 | 19 | 285 | 16 | 92 | 51 | 331 |
-| 360d | 2025-11-27 | 32 | 577 | 17 | 165 | 82 | 613 |
-| last720d | 2024-12-02 | 43 | 860 | 24 | 314 | 116 | 936 |
+| 30d | 2026-10-24 | 3 | 51 | 6 | 11 | 9 | 49 |
+| last60d | 2026-09-24 | 9 | 106 | 7 | 31 | 14 | 103 |
+| 90d | 2026-08-25 | 14 | 164 | 7 | 47 | 20 | 172 |
+| last180d | 2026-05-27 | 19 | 292 | 17 | 91 | 51 | 338 |
+| 360d | 2025-11-28 | 32 | 581 | 18 | 165 | 83 | 620 |
+| last720d | 2024-12-03 | 43 | 867 | 25 | 313 | 117 | 943 |
 
 ## Release 资产
 
@@ -84,7 +84,7 @@ x install topgrade
 
 ## 发行版状态
 
-在 [repology.org](https://repology.org/project/topgrade) 上共有 **102** 个发行版报告此项目。**18** 个 ✅ 已是最新上游版本，**70** 个 ⚠️ 使用旧版本。
+在 [repology.org](https://repology.org/project/topgrade) 上共有 **102** 个发行版报告此项目。**19** 个 ✅ 已是最新上游版本，**69** 个 ⚠️ 使用旧版本。
 
 | 发行版 | 版本 | 状态 |
 |--------|------|------|
@@ -103,4 +103,4 @@ topgrade 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261122.yml` · 2026-11-22T08:26:14Z._
+_数据快照: `data/card/261123.yml` · 2026-11-23T11:10:02Z._
