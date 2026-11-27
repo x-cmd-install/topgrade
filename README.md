@@ -30,9 +30,9 @@ Overall score: **7.5 / 10**
 
 Lowest-scoring checks:
 
+- **Code-Review** (4/10) — Found 7/17 approved changesets -- score normalized to 4
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v17.17.0` (2026-11-17)
-- **Last commit**: 2026-11-24
+- **Last commit**: 2026-11-26
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 4,846 · **Forks**: 309 · **Open issues**: 818 · **Contributors**: 328
+- **Stars**: 4,852 · **Forks**: 311 · **Open issues**: 819 · **Contributors**: 328
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 1359 · **Open PRs**: 26 · **Closed issues**: 639 · **Open issues**: 179 · **Commits**: 2554
+- **Releases**: 80 · **Merged PRs**: 1364 · **Open PRs**: 27 · **Closed issues**: 639 · **Open issues**: 180 · **Commits**: 2559
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-27 | 3 | 47 | 4 | 12 | 9 | 52 |
-| last60d | 2026-09-27 | 8 | 105 | 5 | 29 | 15 | 106 |
-| 90d | 2026-08-28 | 14 | 166 | 5 | 47 | 21 | 175 |
-| last180d | 2026-05-30 | 19 | 294 | 14 | 91 | 52 | 341 |
-| 360d | 2025-12-01 | 31 | 578 | 16 | 165 | 83 | 623 |
-| last720d | 2024-12-06 | 43 | 870 | 23 | 313 | 118 | 946 |
+| 30d | 2026-10-28 | 3 | 51 | 4 | 12 | 10 | 57 |
+| last60d | 2026-09-28 | 8 | 107 | 6 | 28 | 16 | 111 |
+| 90d | 2026-08-29 | 14 | 171 | 6 | 46 | 22 | 180 |
+| last180d | 2026-05-31 | 19 | 299 | 15 | 90 | 53 | 346 |
+| 360d | 2025-12-02 | 31 | 581 | 17 | 165 | 84 | 628 |
+| last720d | 2024-12-07 | 43 | 874 | 24 | 313 | 118 | 951 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for topgrade lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261126.yml` · 2026-11-26T10:00:41Z._
+_Snapshot: `data/card/261127.yml` · 2026-11-27T09:08:56Z._
