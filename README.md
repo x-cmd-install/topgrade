@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,852 · **Forks**: 311 · **Open issues**: 819 · **Contributors**: 328
+- **Stars**: 4,855 · **Forks**: 312 · **Open issues**: 819 · **Contributors**: 328
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 1364 · **Open PRs**: 27 · **Closed issues**: 639 · **Open issues**: 180 · **Commits**: 2559
+- **Releases**: 80 · **Merged PRs**: 1364 · **Open PRs**: 28 · **Closed issues**: 639 · **Open issues**: 180 · **Commits**: 2559
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-28 | 3 | 51 | 4 | 12 | 10 | 57 |
-| last60d | 2026-09-28 | 8 | 107 | 6 | 28 | 16 | 111 |
-| 90d | 2026-08-29 | 14 | 171 | 6 | 46 | 22 | 180 |
-| last180d | 2026-05-31 | 19 | 299 | 15 | 90 | 53 | 346 |
-| 360d | 2025-12-02 | 31 | 581 | 17 | 165 | 84 | 628 |
-| last720d | 2024-12-07 | 43 | 874 | 24 | 313 | 118 | 951 |
+| 30d | 2026-10-29 | 3 | 51 | 5 | 12 | 10 | 57 |
+| last60d | 2026-09-29 | 8 | 107 | 7 | 28 | 15 | 111 |
+| 90d | 2026-08-30 | 14 | 171 | 7 | 46 | 22 | 180 |
+| last180d | 2026-06-01 | 19 | 295 | 16 | 90 | 53 | 346 |
+| 360d | 2025-12-03 | 31 | 579 | 18 | 164 | 84 | 628 |
+| last720d | 2024-12-08 | 42 | 874 | 25 | 312 | 118 | 949 |
 
 ## Release assets
 
@@ -82,6 +82,18 @@ Lowest-scoring checks:
 | [topgrade_17.17.0_arm64.deb](https://github.com/topgrade-rs/topgrade/releases/download/v17.17.0/topgrade_17.17.0_arm64.deb) | 3.7 MiB | `runtime/deb/arm64` |
 | [topgrade_17.17.0_armhf.deb](https://github.com/topgrade-rs/topgrade/releases/download/v17.17.0/topgrade_17.17.0_armhf.deb) | 3.7 MiB | `runtime/deb/armhf` |
 
+## Distribution status
+
+Reported by **102** distros on [repology.org](https://repology.org/project/topgrade). **19** are ✅ on the latest upstream release, **69** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `17.17.0` | ✅ latest |
+| Nix unstable | `17.16.0` | ⚠️ outdated |
+| Void | `17.16.0` | ⚠️ outdated |
+| Alpine edge | `17.17.0` | ✅ latest |
+| openSUSE Tumbleweed | `17.16.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for topgrade lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `topgrade` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -91,4 +103,4 @@ Install metadata for topgrade lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261127.yml` · 2026-11-27T09:08:56Z._
+_Snapshot: `data/card/261128.yml` · 2026-11-28T08:59:13Z._
