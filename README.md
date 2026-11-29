@@ -14,11 +14,11 @@ x install topgrade
 
 ## Code insight
 
-Total: **15,683** lines of code across **56** files in the top 5 languages.
+Total: **15,679** lines of code across **56** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 13,613 | 683 | 2,478 | 46 |
+| Rust | 13,609 | 683 | 2,477 | 46 |
 | Yaml | 1,774 | 9 | 10 | 1 |
 | Toml | 211 | 368 | 164 | 7 |
 | VimScript | 70 | 3 | 10 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v17.17.0` (2026-11-17)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-11-29
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 4,855 · **Forks**: 312 · **Open issues**: 819 · **Contributors**: 328
+- **Stars**: 4,857 · **Forks**: 313 · **Open issues**: 819 · **Contributors**: 329
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 1364 · **Open PRs**: 28 · **Closed issues**: 639 · **Open issues**: 180 · **Commits**: 2559
+- **Releases**: 80 · **Merged PRs**: 1365 · **Open PRs**: 28 · **Closed issues**: 639 · **Open issues**: 180 · **Commits**: 2560
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 3 | 51 | 5 | 12 | 10 | 57 |
-| last60d | 2026-09-29 | 8 | 107 | 7 | 28 | 15 | 111 |
-| 90d | 2026-08-30 | 14 | 171 | 7 | 46 | 22 | 180 |
-| last180d | 2026-06-01 | 19 | 295 | 16 | 90 | 53 | 346 |
-| 360d | 2025-12-03 | 31 | 579 | 18 | 164 | 84 | 628 |
-| last720d | 2024-12-08 | 42 | 874 | 25 | 312 | 118 | 949 |
+| 30d | 2026-10-30 | 3 | 51 | 5 | 12 | 10 | 46 |
+| last60d | 2026-09-30 | 8 | 108 | 7 | 28 | 15 | 104 |
+| 90d | 2026-08-31 | 14 | 170 | 7 | 46 | 22 | 173 |
+| last180d | 2026-06-02 | 19 | 291 | 15 | 90 | 53 | 336 |
+| 360d | 2025-12-04 | 31 | 580 | 18 | 163 | 84 | 620 |
+| last720d | 2024-12-09 | 42 | 873 | 25 | 312 | 118 | 950 |
 
 ## Release assets
 
@@ -84,7 +84,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **102** distros on [repology.org](https://repology.org/project/topgrade). **19** are ✅ on the latest upstream release, **69** are ⚠️ on an older version.
+Reported by **102** distros on [repology.org](https://repology.org/project/topgrade). **20** are ✅ on the latest upstream release, **68** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -103,4 +103,4 @@ Install metadata for topgrade lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:59:13Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T08:55:13Z._
