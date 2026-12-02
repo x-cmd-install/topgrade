@@ -14,19 +14,19 @@ x install topgrade
 
 ## Code insight
 
-Total: **15,681** lines of code across **56** files in the top 5 languages.
+Total: **15,754** lines of code across **56** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 13,611 | 686 | 2,477 | 46 |
-| Yaml | 1,774 | 9 | 10 | 1 |
+| Rust | 13,675 | 690 | 2,485 | 46 |
+| Yaml | 1,783 | 9 | 10 | 1 |
 | Toml | 211 | 368 | 164 | 7 |
 | VimScript | 70 | 3 | 10 | 1 |
 | Sh | 6 | 2 | 2 | 1 |
 
 ## OpenSSF Scorecard
 
-Overall score: **7.6 / 10**
+Overall score: **7.7 / 10**
 
 Lowest-scoring checks:
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v17.17.0` (2026-11-17)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-02
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 4,859 · **Forks**: 315 · **Open issues**: 821 · **Contributors**: 330
+- **Stars**: 4,864 · **Forks**: 315 · **Open issues**: 821 · **Contributors**: 332
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 1371 · **Open PRs**: 30 · **Closed issues**: 641 · **Open issues**: 180 · **Commits**: 2566
+- **Releases**: 80 · **Merged PRs**: 1376 · **Open PRs**: 29 · **Closed issues**: 646 · **Open issues**: 175 · **Commits**: 2571
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 3 | 57 | 7 | 14 | 9 | 52 |
-| last60d | 2026-10-02 | 8 | 111 | 9 | 27 | 15 | 110 |
-| 90d | 2026-09-02 | 14 | 174 | 9 | 45 | 21 | 179 |
-| last180d | 2026-06-04 | 19 | 293 | 17 | 92 | 53 | 342 |
-| 360d | 2025-12-06 | 31 | 582 | 20 | 164 | 84 | 626 |
-| last720d | 2024-12-11 | 42 | 877 | 27 | 314 | 118 | 954 |
+| 30d | 2026-11-02 | 3 | 60 | 6 | 16 | 6 | 57 |
+| last60d | 2026-10-03 | 7 | 116 | 8 | 31 | 11 | 115 |
+| 90d | 2026-09-03 | 14 | 175 | 8 | 50 | 16 | 184 |
+| last180d | 2026-06-05 | 19 | 297 | 16 | 97 | 46 | 347 |
+| 360d | 2025-12-07 | 30 | 586 | 19 | 169 | 78 | 631 |
+| last720d | 2024-12-12 | 42 | 881 | 26 | 318 | 113 | 957 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for topgrade lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T19:14:20Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T22:09:09Z._
