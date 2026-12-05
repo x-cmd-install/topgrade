@@ -47,22 +47,22 @@ x install topgrade
 
 ## 流行度
 
-- **Star**: 4,875 · **Fork**: 317 · **开放 issue**: 823 · **贡献者**: 332
+- **Star**: 4,882 · **Fork**: 319 · **开放 issue**: 825 · **贡献者**: 332
 
 ## 累计统计
 
-- **发布数**: 80 · **已合并 PR**: 1376 · **开放 PR**: 32 · **已关闭 issue**: 646 · **开放 issue**: 177 · **提交数**: 2571
+- **发布数**: 80 · **已合并 PR**: 1376 · **开放 PR**: 37 · **已关闭 issue**: 646 · **开放 issue**: 179 · **提交数**: 2571
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 2 | 59 | 8 | 13 | 7 | 57 |
-| last60d | 2026-10-05 | 7 | 114 | 11 | 31 | 13 | 115 |
-| 90d | 2026-09-05 | 14 | 174 | 11 | 49 | 18 | 184 |
-| last180d | 2026-06-07 | 19 | 297 | 19 | 97 | 48 | 347 |
-| 360d | 2025-12-09 | 30 | 584 | 22 | 168 | 80 | 631 |
-| last720d | 2024-12-14 | 42 | 881 | 29 | 318 | 115 | 955 |
+| 30d | 2026-11-05 | 2 | 53 | 13 | 12 | 9 | 57 |
+| last60d | 2026-10-06 | 7 | 114 | 16 | 29 | 14 | 115 |
+| 90d | 2026-09-06 | 14 | 174 | 16 | 49 | 20 | 184 |
+| last180d | 2026-06-08 | 19 | 295 | 24 | 97 | 50 | 347 |
+| 360d | 2025-12-10 | 30 | 582 | 27 | 168 | 82 | 631 |
+| last720d | 2024-12-15 | 42 | 881 | 34 | 318 | 117 | 955 |
 
 ## Release 资产
 
@@ -82,18 +82,6 @@ x install topgrade
 | [topgrade_17.17.0_arm64.deb](https://github.com/topgrade-rs/topgrade/releases/download/v17.17.0/topgrade_17.17.0_arm64.deb) | 3.7 MiB | `runtime/deb/arm64` |
 | [topgrade_17.17.0_armhf.deb](https://github.com/topgrade-rs/topgrade/releases/download/v17.17.0/topgrade_17.17.0_armhf.deb) | 3.7 MiB | `runtime/deb/armhf` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/topgrade) 上共有 **103** 个发行版报告此项目。**22** 个 ✅ 已是最新上游版本，**67** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `17.17.0` | ✅ latest |
-| Nix unstable | `17.17.0` | ✅ latest |
-| Void | `17.17.0` | ✅ latest |
-| Alpine edge | `17.17.0` | ✅ latest |
-| openSUSE Tumbleweed | `17.16.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 topgrade 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `topgrade` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -103,4 +91,4 @@ topgrade 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T01:49:24Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T09:29:07Z._
