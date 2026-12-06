@@ -26,7 +26,7 @@ Total: **15,754** lines of code across **56** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.7 / 10**
+Overall score: **7.6 / 10**
 
 Lowest-scoring checks:
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v17.17.0` (2026-11-17)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-05
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 4,882 · **Forks**: 319 · **Open issues**: 825 · **Contributors**: 332
+- **Stars**: 4,888 · **Forks**: 319 · **Open issues**: 825 · **Contributors**: 332
 
 ## Totals (cumulative)
 
-- **Releases**: 80 · **Merged PRs**: 1376 · **Open PRs**: 37 · **Closed issues**: 646 · **Open issues**: 179 · **Commits**: 2571
+- **Releases**: 80 · **Merged PRs**: 1380 · **Open PRs**: 39 · **Closed issues**: 647 · **Open issues**: 178 · **Commits**: 2575
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 2 | 53 | 13 | 12 | 9 | 57 |
-| last60d | 2026-10-06 | 7 | 114 | 16 | 29 | 14 | 115 |
-| 90d | 2026-09-06 | 14 | 174 | 16 | 49 | 20 | 184 |
-| last180d | 2026-06-08 | 19 | 295 | 24 | 97 | 50 | 347 |
-| 360d | 2025-12-10 | 30 | 582 | 27 | 168 | 82 | 631 |
-| last720d | 2024-12-15 | 42 | 881 | 34 | 318 | 117 | 955 |
+| 30d | 2026-11-06 | 2 | 55 | 15 | 12 | 8 | 0 |
+| last60d | 2026-10-07 | 7 | 114 | 18 | 30 | 13 | 0 |
+| 90d | 2026-09-07 | 14 | 175 | 18 | 50 | 19 | 0 |
+| last180d | 2026-06-09 | 19 | 298 | 26 | 96 | 49 | 0 |
+| 360d | 2025-12-11 | 30 | 586 | 29 | 168 | 81 | 0 |
+| last720d | 2024-12-16 | 42 | 885 | 36 | 319 | 116 | 959 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for topgrade lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:29:07Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:36:29Z._
