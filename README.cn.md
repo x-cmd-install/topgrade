@@ -14,25 +14,15 @@ x install topgrade
 
 ## 代码洞察
 
-合计: **15,754** 行代码（覆盖前 5 种语言、共 **56** 个文件）。
+合计: **15,713** 行代码（覆盖前 5 种语言、共 **56** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 13,675 | 690 | 2,485 | 46 |
+| Rust | 13,635 | 686 | 2,471 | 46 |
 | Yaml | 1,783 | 9 | 10 | 1 |
-| Toml | 211 | 368 | 164 | 7 |
+| Toml | 210 | 357 | 160 | 7 |
 | VimScript | 70 | 3 | 10 | 1 |
 | Sh | 6 | 2 | 2 | 1 |
-
-## OpenSSF Scorecard 评分
-
-总评分: **7.6 / 10**
-
-评分最低的几项:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## 源代码
 
@@ -41,46 +31,46 @@ x install topgrade
 
 ## 发布
 
-- **最新版本**: `v17.17.0` (2026-11-17)
-- **最近提交**: 2026-12-05
+- **最新版本**: `v18.0.0` (2026-12-06)
+- **最近提交**: 2026-12-08
 - **Release 含资产**: 13 个
 
 ## 流行度
 
-- **Star**: 4,888 · **Fork**: 319 · **开放 issue**: 825 · **贡献者**: 332
+- **Star**: 4,901 · **Fork**: 318 · **开放 issue**: 829 · **贡献者**: 332
 
 ## 累计统计
 
-- **发布数**: 80 · **已合并 PR**: 1380 · **开放 PR**: 39 · **已关闭 issue**: 647 · **开放 issue**: 178 · **提交数**: 2575
+- **发布数**: 81 · **已合并 PR**: 1394 · **开放 PR**: 38 · **已关闭 issue**: 649 · **开放 issue**: 180 · **提交数**: 2593
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 2 | 55 | 15 | 12 | 8 | 0 |
-| last60d | 2026-10-07 | 7 | 114 | 18 | 30 | 13 | 0 |
-| 90d | 2026-09-07 | 14 | 175 | 18 | 50 | 19 | 0 |
-| last180d | 2026-06-09 | 19 | 298 | 26 | 96 | 49 | 0 |
-| 360d | 2025-12-11 | 30 | 586 | 29 | 168 | 81 | 0 |
-| last720d | 2024-12-16 | 42 | 885 | 36 | 319 | 116 | 959 |
+| 30d | 2026-11-08 | 3 | 64 | 13 | 11 | 10 | 56 |
+| last60d | 2026-10-09 | 8 | 126 | 17 | 30 | 16 | 120 |
+| 90d | 2026-09-09 | 15 | 183 | 17 | 51 | 19 | 173 |
+| last180d | 2026-06-11 | 19 | 310 | 25 | 97 | 51 | 354 |
+| 360d | 2025-12-13 | 31 | 595 | 28 | 170 | 81 | 641 |
+| last720d | 2024-12-18 | 43 | 899 | 35 | 321 | 118 | 977 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [topgrade-v17.17.0-aarch64-apple-darwin.tar.gz](https://github.com/topgrade-rs/topgrade/releases/download/v17.17.0/topgrade-v17.17.0-aarch64-apple-darwin.tar.gz) | 4.7 MiB | `native/darwin/arm64` |
-| [topgrade-v17.17.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/topgrade-rs/topgrade/releases/download/v17.17.0/topgrade-v17.17.0-aarch64-unknown-linux-gnu.tar.gz) | 5.9 MiB | `native/linux/arm64/glibc` |
-| [topgrade-v17.17.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/topgrade-rs/topgrade/releases/download/v17.17.0/topgrade-v17.17.0-aarch64-unknown-linux-musl.tar.gz) | 5.9 MiB | `native/linux/arm64/musl` |
-| [topgrade-v17.17.0-armv7-unknown-linux-gnueabihf.tar.gz](https://github.com/topgrade-rs/topgrade/releases/download/v17.17.0/topgrade-v17.17.0-armv7-unknown-linux-gnueabihf.tar.gz) | 5.7 MiB | `native/linux/arm/glibc` |
-| [topgrade-v17.17.0-x86_64-apple-darwin.tar.gz](https://github.com/topgrade-rs/topgrade/releases/download/v17.17.0/topgrade-v17.17.0-x86_64-apple-darwin.tar.gz) | 5.1 MiB | `native/darwin/x64` |
-| [topgrade-v17.17.0-x86_64-pc-windows-msvc.zip](https://github.com/topgrade-rs/topgrade/releases/download/v17.17.0/topgrade-v17.17.0-x86_64-pc-windows-msvc.zip) | 4.7 MiB | `native/win/x64` |
-| [topgrade-v17.17.0-x86_64-unknown-freebsd.tar.gz](https://github.com/topgrade-rs/topgrade/releases/download/v17.17.0/topgrade-v17.17.0-x86_64-unknown-freebsd.tar.gz) | 5.8 MiB | `native/linux/x64` |
-| [topgrade-v17.17.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/topgrade-rs/topgrade/releases/download/v17.17.0/topgrade-v17.17.0-x86_64-unknown-linux-gnu.tar.gz) | 6.3 MiB | `native/linux/x64/glibc` |
-| [topgrade-v17.17.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/topgrade-rs/topgrade/releases/download/v17.17.0/topgrade-v17.17.0-x86_64-unknown-linux-musl.tar.gz) | 6.4 MiB | `native/linux/x64/musl` |
-| [topgrade-v17.17.0-x86_64-unknown-openbsd.tar.gz](https://github.com/topgrade-rs/topgrade/releases/download/v17.17.0/topgrade-v17.17.0-x86_64-unknown-openbsd.tar.gz) | 5.9 MiB | `native/linux/x64` |
-| [topgrade_17.17.0_amd64.deb](https://github.com/topgrade-rs/topgrade/releases/download/v17.17.0/topgrade_17.17.0_amd64.deb) | 4.2 MiB | `runtime/deb/amd64` |
-| [topgrade_17.17.0_arm64.deb](https://github.com/topgrade-rs/topgrade/releases/download/v17.17.0/topgrade_17.17.0_arm64.deb) | 3.7 MiB | `runtime/deb/arm64` |
-| [topgrade_17.17.0_armhf.deb](https://github.com/topgrade-rs/topgrade/releases/download/v17.17.0/topgrade_17.17.0_armhf.deb) | 3.7 MiB | `runtime/deb/armhf` |
+| [topgrade-v18.0.0-aarch64-apple-darwin.tar.gz](https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade-v18.0.0-aarch64-apple-darwin.tar.gz) | 4.8 MiB | `native/darwin/arm64` |
+| [topgrade-v18.0.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade-v18.0.0-aarch64-unknown-linux-gnu.tar.gz) | 6.2 MiB | `native/linux/arm64/glibc` |
+| [topgrade-v18.0.0-aarch64-unknown-linux-musl.tar.gz](https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade-v18.0.0-aarch64-unknown-linux-musl.tar.gz) | 6.2 MiB | `native/linux/arm64/musl` |
+| [topgrade-v18.0.0-armv7-unknown-linux-gnueabihf.tar.gz](https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade-v18.0.0-armv7-unknown-linux-gnueabihf.tar.gz) | 6.0 MiB | `native/linux/arm/glibc` |
+| [topgrade-v18.0.0-x86_64-apple-darwin.tar.gz](https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade-v18.0.0-x86_64-apple-darwin.tar.gz) | 5.3 MiB | `native/darwin/x64` |
+| [topgrade-v18.0.0-x86_64-pc-windows-msvc.zip](https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade-v18.0.0-x86_64-pc-windows-msvc.zip) | 4.9 MiB | `native/win/x64` |
+| [topgrade-v18.0.0-x86_64-unknown-freebsd.tar.gz](https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade-v18.0.0-x86_64-unknown-freebsd.tar.gz) | 5.7 MiB | `native/linux/x64` |
+| [topgrade-v18.0.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade-v18.0.0-x86_64-unknown-linux-gnu.tar.gz) | 6.6 MiB | `native/linux/x64/glibc` |
+| [topgrade-v18.0.0-x86_64-unknown-linux-musl.tar.gz](https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade-v18.0.0-x86_64-unknown-linux-musl.tar.gz) | 6.7 MiB | `native/linux/x64/musl` |
+| [topgrade-v18.0.0-x86_64-unknown-openbsd.tar.gz](https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade-v18.0.0-x86_64-unknown-openbsd.tar.gz) | 5.7 MiB | `native/linux/x64` |
+| [topgrade_18.0.0_amd64.deb](https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade_18.0.0_amd64.deb) | 4.5 MiB | `runtime/deb/amd64` |
+| [topgrade_18.0.0_arm64.deb](https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade_18.0.0_arm64.deb) | 4.0 MiB | `runtime/deb/arm64` |
+| [topgrade_18.0.0_armhf.deb](https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade_18.0.0_armhf.deb) | 3.9 MiB | `runtime/deb/armhf` |
 
 ## 改进这些数据
 
@@ -91,4 +81,4 @@ topgrade 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261206.yml` · 2026-12-06T08:36:30Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T12:50:59Z._
