@@ -24,6 +24,16 @@ Total: **15,713** lines of code across **56** files in the top 5 languages.
 | VimScript | 70 | 3 | 10 | 1 |
 | Sh | 6 | 2 | 2 | 1 |
 
+## OpenSSF Scorecard
+
+Overall score: **7.5 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (4/10) — Found 6/14 approved changesets -- score normalized to 4
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/topgrade-rs/topgrade>
@@ -37,7 +47,7 @@ Total: **15,713** lines of code across **56** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 4,901 · **Forks**: 318 · **Open issues**: 829 · **Contributors**: 332
+- **Stars**: 4,903 · **Forks**: 319 · **Open issues**: 829 · **Contributors**: 332
 
 ## Totals (cumulative)
 
@@ -47,12 +57,12 @@ Total: **15,713** lines of code across **56** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 3 | 64 | 13 | 11 | 10 | 56 |
-| last60d | 2026-10-09 | 8 | 126 | 17 | 30 | 16 | 120 |
-| 90d | 2026-09-09 | 15 | 183 | 17 | 51 | 19 | 173 |
-| last180d | 2026-06-11 | 19 | 310 | 25 | 97 | 51 | 354 |
-| 360d | 2025-12-13 | 31 | 595 | 28 | 170 | 81 | 641 |
-| last720d | 2024-12-18 | 43 | 899 | 35 | 321 | 118 | 977 |
+| 30d | 2026-11-09 | 3 | 58 | 13 | 10 | 9 | 56 |
+| last60d | 2026-10-10 | 8 | 125 | 17 | 30 | 16 | 120 |
+| 90d | 2026-09-10 | 15 | 179 | 17 | 51 | 19 | 173 |
+| last180d | 2026-06-12 | 19 | 309 | 25 | 97 | 51 | 354 |
+| 360d | 2025-12-14 | 31 | 593 | 28 | 170 | 81 | 641 |
+| last720d | 2024-12-19 | 43 | 899 | 35 | 320 | 118 | 977 |
 
 ## Release assets
 
@@ -81,4 +91,4 @@ Install metadata for topgrade lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:50:59Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T13:32:34Z._

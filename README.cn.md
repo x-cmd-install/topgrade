@@ -24,6 +24,16 @@ x install topgrade
 | VimScript | 70 | 3 | 10 | 1 |
 | Sh | 6 | 2 | 2 | 1 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **7.5 / 10**
+
+评分最低的几项:
+
+- **Code-Review** (4/10) — Found 6/14 approved changesets -- score normalized to 4
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/topgrade-rs/topgrade>
@@ -37,7 +47,7 @@ x install topgrade
 
 ## 流行度
 
-- **Star**: 4,901 · **Fork**: 318 · **开放 issue**: 829 · **贡献者**: 332
+- **Star**: 4,903 · **Fork**: 319 · **开放 issue**: 829 · **贡献者**: 332
 
 ## 累计统计
 
@@ -47,12 +57,12 @@ x install topgrade
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 3 | 64 | 13 | 11 | 10 | 56 |
-| last60d | 2026-10-09 | 8 | 126 | 17 | 30 | 16 | 120 |
-| 90d | 2026-09-09 | 15 | 183 | 17 | 51 | 19 | 173 |
-| last180d | 2026-06-11 | 19 | 310 | 25 | 97 | 51 | 354 |
-| 360d | 2025-12-13 | 31 | 595 | 28 | 170 | 81 | 641 |
-| last720d | 2024-12-18 | 43 | 899 | 35 | 321 | 118 | 977 |
+| 30d | 2026-11-09 | 3 | 58 | 13 | 10 | 9 | 56 |
+| last60d | 2026-10-10 | 8 | 125 | 17 | 30 | 16 | 120 |
+| 90d | 2026-09-10 | 15 | 179 | 17 | 51 | 19 | 173 |
+| last180d | 2026-06-12 | 19 | 309 | 25 | 97 | 51 | 354 |
+| 360d | 2025-12-14 | 31 | 593 | 28 | 170 | 81 | 641 |
+| last720d | 2024-12-19 | 43 | 899 | 35 | 320 | 118 | 977 |
 
 ## Release 资产
 
@@ -81,4 +91,4 @@ topgrade 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261208.yml` · 2026-12-08T12:50:59Z._
+_数据快照: `data/card/261209.yml` · 2026-12-09T13:32:36Z._
