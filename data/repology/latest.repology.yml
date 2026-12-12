@@ -1,3 +1,10 @@
+- repo: crates_io
+  srcname: topgrade
+  visiblename: topgrade
+  version: 18.0.0
+  origversion: null
+  status: newest
+  summary: Upgrade all the things
 - repo: alpine_3_19
   subrepo: community
   srcname: topgrade
@@ -61,6 +68,18 @@
   summary: Zsh completions for topgrade
   maintainers:
     - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: aur
+  srcname: topgrade-git
+  binname: topgrade-git
+  visiblename: topgrade-git
+  version: 17.12.0.r1.gd81c460
+  origversion: 17.12.0.r1.gd81c460-1
+  status: rolling
+  summary: Upgrade all the things
+  maintainers:
+    - yochananmarqos@aur
   licenses:
     - GPL-3.0-or-later
 - repo: alpine_3_20
@@ -137,6 +156,301 @@
   origversion: 16.0.1-r0
   status: outdated
   summary: run upgrades of packages in OS and other package managers
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade-bash-completion
+  visiblename: topgrade-bash-completion
+  version: 16.0.1
+  origversion: 16.0.1-r0
+  status: outdated
+  summary: Bash completions for topgrade
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade-doc
+  visiblename: topgrade-doc
+  version: 16.0.1
+  origversion: 16.0.1-r0
+  status: outdated
+  summary: run upgrades of packages in OS and other package managers (documentation)
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade-fish-completion
+  visiblename: topgrade-fish-completion
+  version: 16.0.1
+  origversion: 16.0.1-r0
+  status: outdated
+  summary: Fish completions for topgrade
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: chimera
+  subrepo: user
+  srcname: topgrade
+  binname: topgrade
+  visiblename: topgrade
+  version: 17.8.0
+  origversion: 17.8.0-r0
+  status: outdated
+  summary: Multiple package-manager system updater
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_21
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade-zsh-completion
+  visiblename: topgrade-zsh-completion
+  version: 16.0.1
+  origversion: 16.0.1-r0
+  status: outdated
+  summary: Zsh completions for topgrade
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade
+  visiblename: topgrade
+  version: 16.0.2
+  origversion: 16.0.2-r0
+  status: outdated
+  summary: run upgrades of packages in OS and other package managers
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade-bash-completion
+  visiblename: topgrade-bash-completion
+  version: 16.0.2
+  origversion: 16.0.2-r0
+  status: outdated
+  summary: Bash completions for topgrade
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade-doc
+  visiblename: topgrade-doc
+  version: 16.0.2
+  origversion: 16.0.2-r0
+  status: outdated
+  summary: run upgrades of packages in OS and other package managers (documentation)
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade-fish-completion
+  visiblename: topgrade-fish-completion
+  version: 16.0.2
+  origversion: 16.0.2-r0
+  status: outdated
+  summary: Fish completions for topgrade
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_22
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade-zsh-completion
+  visiblename: topgrade-zsh-completion
+  version: 16.0.2
+  origversion: 16.0.2-r0
+  status: outdated
+  summary: Zsh completions for topgrade
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade
+  visiblename: topgrade
+  version: 16.8.0
+  origversion: 16.8.0-r0
+  status: outdated
+  summary: run upgrades of packages in OS and other package managers
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade-bash-completion
+  visiblename: topgrade-bash-completion
+  version: 16.8.0
+  origversion: 16.8.0-r0
+  status: outdated
+  summary: Bash completions for topgrade
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade-doc
+  visiblename: topgrade-doc
+  version: 16.8.0
+  origversion: 16.8.0-r0
+  status: outdated
+  summary: run upgrades of packages in OS and other package managers (documentation)
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: chimera
+  subrepo: user
+  srcname: topgrade
+  binname: topgrade-bashcomp
+  visiblename: topgrade-bashcomp
+  version: 17.8.0
+  origversion: 17.8.0-r0
+  status: outdated
+  summary: Multiple package-manager system updater (bash completions)
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade-fish-completion
+  visiblename: topgrade-fish-completion
+  version: 16.8.0
+  origversion: 16.8.0-r0
+  status: outdated
+  summary: Fish completions for topgrade
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade-zsh-completion
+  visiblename: topgrade-zsh-completion
+  version: 16.8.0
+  origversion: 16.8.0-r0
+  status: outdated
+  summary: Zsh completions for topgrade
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade
+  visiblename: topgrade
+  version: 17.4.0
+  origversion: 17.4.0-r0
+  status: outdated
+  summary: run upgrades of packages in OS and other package managers
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade-bash-completion
+  visiblename: topgrade-bash-completion
+  version: 17.4.0
+  origversion: 17.4.0-r0
+  status: outdated
+  summary: Bash completions for topgrade
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade-doc
+  visiblename: topgrade-doc
+  version: 17.4.0
+  origversion: 17.4.0-r0
+  status: outdated
+  summary: run upgrades of packages in OS and other package managers (documentation)
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade-fish-completion
+  visiblename: topgrade-fish-completion
+  version: 17.4.0
+  origversion: 17.4.0-r0
+  status: outdated
+  summary: Fish completions for topgrade
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_24
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade-zsh-completion
+  visiblename: topgrade-zsh-completion
+  version: 17.4.0
+  origversion: 17.4.0-r0
+  status: outdated
+  summary: Zsh completions for topgrade
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade
+  visiblename: topgrade
+  version: 17.17.0
+  origversion: 17.17.0-r0
+  status: outdated
+  summary: run upgrades of packages in OS and other package managers
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_25
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade-bash-completion
+  visiblename: topgrade-bash-completion
+  version: 17.17.0
+  origversion: 17.17.0-r0
+  status: outdated
+  summary: Bash completions for topgrade
   maintainers:
     - seanmcavoy@gmail.com
   licenses:
@@ -152,269 +466,39 @@
   summary: Multiple package-manager system updater (fish completions)
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_3_21
-  subrepo: community
-  srcname: topgrade
-  binname: topgrade-bash-completion
-  visiblename: topgrade-bash-completion
-  version: 16.0.1
-  origversion: 16.0.1-r0
-  status: outdated
-  summary: Bash completions for topgrade
-  maintainers:
-    - seanmcavoy@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_21
+- repo: alpine_3_25
   subrepo: community
   srcname: topgrade
   binname: topgrade-doc
   visiblename: topgrade-doc
-  version: 16.0.1
-  origversion: 16.0.1-r0
+  version: 17.17.0
+  origversion: 17.17.0-r0
   status: outdated
   summary: run upgrades of packages in OS and other package managers (documentation)
   maintainers:
     - seanmcavoy@gmail.com
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_3_21
+- repo: alpine_3_25
   subrepo: community
   srcname: topgrade
   binname: topgrade-fish-completion
   visiblename: topgrade-fish-completion
-  version: 16.0.1
-  origversion: 16.0.1-r0
+  version: 17.17.0
+  origversion: 17.17.0-r0
   status: outdated
   summary: Fish completions for topgrade
   maintainers:
     - seanmcavoy@gmail.com
   licenses:
     - GPL-3.0-or-later
-- repo: alpine_3_21
+- repo: alpine_3_25
   subrepo: community
   srcname: topgrade
   binname: topgrade-zsh-completion
   visiblename: topgrade-zsh-completion
-  version: 16.0.1
-  origversion: 16.0.1-r0
-  status: outdated
-  summary: Zsh completions for topgrade
-  maintainers:
-    - seanmcavoy@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: topgrade
-  binname: topgrade
-  visiblename: topgrade
-  version: 16.0.2
-  origversion: 16.0.2-r0
-  status: outdated
-  summary: run upgrades of packages in OS and other package managers
-  maintainers:
-    - seanmcavoy@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: topgrade
-  binname: topgrade-bash-completion
-  visiblename: topgrade-bash-completion
-  version: 16.0.2
-  origversion: 16.0.2-r0
-  status: outdated
-  summary: Bash completions for topgrade
-  maintainers:
-    - seanmcavoy@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: topgrade
-  binname: topgrade-doc
-  visiblename: topgrade-doc
-  version: 16.0.2
-  origversion: 16.0.2-r0
-  status: outdated
-  summary: run upgrades of packages in OS and other package managers (documentation)
-  maintainers:
-    - seanmcavoy@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: topgrade
-  binname: topgrade-fish-completion
-  visiblename: topgrade-fish-completion
-  version: 16.0.2
-  origversion: 16.0.2-r0
-  status: outdated
-  summary: Fish completions for topgrade
-  maintainers:
-    - seanmcavoy@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_22
-  subrepo: community
-  srcname: topgrade
-  binname: topgrade-zsh-completion
-  visiblename: topgrade-zsh-completion
-  version: 16.0.2
-  origversion: 16.0.2-r0
-  status: outdated
-  summary: Zsh completions for topgrade
-  maintainers:
-    - seanmcavoy@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: chimera
-  subrepo: user
-  srcname: topgrade
-  binname: topgrade-man
-  visiblename: topgrade-man
-  version: 17.8.0
-  origversion: 17.8.0-r0
-  status: outdated
-  summary: Multiple package-manager system updater (manual pages)
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: topgrade
-  binname: topgrade
-  visiblename: topgrade
-  version: 16.8.0
-  origversion: 16.8.0-r0
-  status: outdated
-  summary: run upgrades of packages in OS and other package managers
-  maintainers:
-    - seanmcavoy@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: topgrade
-  binname: topgrade-bash-completion
-  visiblename: topgrade-bash-completion
-  version: 16.8.0
-  origversion: 16.8.0-r0
-  status: outdated
-  summary: Bash completions for topgrade
-  maintainers:
-    - seanmcavoy@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: topgrade
-  binname: topgrade-doc
-  visiblename: topgrade-doc
-  version: 16.8.0
-  origversion: 16.8.0-r0
-  status: outdated
-  summary: run upgrades of packages in OS and other package managers (documentation)
-  maintainers:
-    - seanmcavoy@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: topgrade
-  binname: topgrade-fish-completion
-  visiblename: topgrade-fish-completion
-  version: 16.8.0
-  origversion: 16.8.0-r0
-  status: outdated
-  summary: Fish completions for topgrade
-  maintainers:
-    - seanmcavoy@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_23
-  subrepo: community
-  srcname: topgrade
-  binname: topgrade-zsh-completion
-  visiblename: topgrade-zsh-completion
-  version: 16.8.0
-  origversion: 16.8.0-r0
-  status: outdated
-  summary: Zsh completions for topgrade
-  maintainers:
-    - seanmcavoy@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: topgrade
-  binname: topgrade
-  visiblename: topgrade
-  version: 17.4.0
-  origversion: 17.4.0-r0
-  status: outdated
-  summary: run upgrades of packages in OS and other package managers
-  maintainers:
-    - seanmcavoy@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: topgrade
-  binname: topgrade-bash-completion
-  visiblename: topgrade-bash-completion
-  version: 17.4.0
-  origversion: 17.4.0-r0
-  status: outdated
-  summary: Bash completions for topgrade
-  maintainers:
-    - seanmcavoy@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: topgrade
-  binname: topgrade-doc
-  visiblename: topgrade-doc
-  version: 17.4.0
-  origversion: 17.4.0-r0
-  status: outdated
-  summary: run upgrades of packages in OS and other package managers (documentation)
-  maintainers:
-    - seanmcavoy@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: topgrade
-  binname: topgrade-fish-completion
-  visiblename: topgrade-fish-completion
-  version: 17.4.0
-  origversion: 17.4.0-r0
-  status: outdated
-  summary: Fish completions for topgrade
-  maintainers:
-    - seanmcavoy@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: chimera
-  subrepo: user
-  srcname: topgrade
-  binname: topgrade-zshcomp
-  visiblename: topgrade-zshcomp
-  version: 17.8.0
-  origversion: 17.8.0-r0
-  status: outdated
-  summary: Multiple package-manager system updater (zsh completions)
-  licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_24
-  subrepo: community
-  srcname: topgrade
-  binname: topgrade-zsh-completion
-  visiblename: topgrade-zsh-completion
-  version: 17.4.0
-  origversion: 17.4.0-r0
+  version: 17.17.0
+  origversion: 17.17.0-r0
   status: outdated
   summary: Zsh completions for topgrade
   maintainers:
@@ -428,7 +512,7 @@
   visiblename: topgrade
   version: 17.17.0
   origversion: 17.17.0-r0
-  status: newest
+  status: outdated
   summary: run upgrades of packages in OS and other package managers
   maintainers:
     - seanmcavoy@gmail.com
@@ -441,7 +525,7 @@
   visiblename: topgrade-bash-completion
   version: 17.17.0
   origversion: 17.17.0-r0
-  status: newest
+  status: outdated
   summary: Bash completions for topgrade
   maintainers:
     - seanmcavoy@gmail.com
@@ -454,7 +538,7 @@
   visiblename: topgrade-doc
   version: 17.17.0
   origversion: 17.17.0-r0
-  status: newest
+  status: outdated
   summary: run upgrades of packages in OS and other package managers (documentation)
   maintainers:
     - seanmcavoy@gmail.com
@@ -467,7 +551,7 @@
   visiblename: topgrade-fish-completion
   version: 17.17.0
   origversion: 17.17.0-r0
-  status: newest
+  status: outdated
   summary: Fish completions for topgrade
   maintainers:
     - seanmcavoy@gmail.com
@@ -480,7 +564,7 @@
   visiblename: topgrade-zsh-completion
   version: 17.17.0
   origversion: 17.17.0-r0
-  status: newest
+  status: outdated
   summary: Zsh completions for topgrade
   maintainers:
     - seanmcavoy@gmail.com
@@ -502,8 +586,8 @@
   srcname: topgrade
   binname: topgrade
   visiblename: topgrade
-  version: 17.17.0
-  origversion: 17.17.0-1
+  version: 18.0.0
+  origversion: 18.0.0-1
   status: newest
   summary: Upgrade all the things
   maintainers:
@@ -515,8 +599,8 @@
   srcname: topgrade-bin
   binname: topgrade-bin
   visiblename: topgrade-bin
-  version: 17.17.0
-  origversion: 17.17.0-1
+  version: 18.0.0
+  origversion: 18.0.0-1
   status: newest
   summary: Upgrade all the things
   maintainers:
@@ -524,54 +608,35 @@
     - s34m@aur
   licenses:
     - GPL3
-- repo: aur
-  srcname: topgrade-git
-  binname: topgrade-git
-  visiblename: topgrade-git
-  version: 17.12.0.r1.gd81c460
-  origversion: 17.12.0.r1.gd81c460-1
-  status: rolling
-  summary: Upgrade all the things
-  maintainers:
-    - yochananmarqos@aur
+- repo: chimera
+  subrepo: user
+  srcname: topgrade
+  binname: topgrade-man
+  visiblename: topgrade-man
+  version: 17.8.0
+  origversion: 17.8.0-r0
+  status: outdated
+  summary: Multiple package-manager system updater (manual pages)
   licenses:
     - GPL-3.0-or-later
 - repo: chimera
   subrepo: user
   srcname: topgrade
-  binname: topgrade
-  visiblename: topgrade
+  binname: topgrade-zshcomp
+  visiblename: topgrade-zshcomp
   version: 17.8.0
   origversion: 17.8.0-r0
   status: outdated
-  summary: Multiple package-manager system updater
-  licenses:
-    - GPL-3.0-or-later
-- repo: chimera
-  subrepo: user
-  srcname: topgrade
-  binname: topgrade-bashcomp
-  visiblename: topgrade-bashcomp
-  version: 17.8.0
-  origversion: 17.8.0-r0
-  status: outdated
-  summary: Multiple package-manager system updater (bash completions)
+  summary: Multiple package-manager system updater (zsh completions)
   licenses:
     - GPL-3.0-or-later
 - repo: chocolatey
   binname: topgrade
   visiblename: Topgrade (Portable)
-  version: 17.17.0
+  version: 18.0.0
   origversion: null
   status: newest
   summary: Topgrade is a cli program update utility
-- repo: crates_io
-  srcname: topgrade
-  visiblename: topgrade
-  version: 17.17.0
-  origversion: null
-  status: newest
-  summary: Upgrade all the things
 - repo: exherbo
   subrepo: keruspe
   srcname: sys-apps/topgrade
@@ -599,7 +664,7 @@
 - repo: homebrew
   srcname: topgrade
   visiblename: topgrade
-  version: 17.17.0
+  version: 18.0.0
   origversion: null
   status: newest
   summary: Upgrade all the things
@@ -640,8 +705,8 @@
   srcname: topgrade
   binname: topgrade
   visiblename: topgrade
-  version: 17.17.0
-  origversion: 17.17.0-1
+  version: 18.0.0
+  origversion: 18.0.0-1
   status: newest
   summary: Upgrade all the things
   licenses:
@@ -651,8 +716,8 @@
   srcname: topgrade
   binname: topgrade
   visiblename: topgrade
-  version: 17.17.0
-  origversion: 17.17.0-1
+  version: 18.0.0
+  origversion: 18.0.0-1
   status: newest
   summary: Upgrade all the things
   licenses:
@@ -732,7 +797,7 @@
 - repo: nix_unstable
   srcname: topgrade
   visiblename: topgrade
-  version: 17.17.0
+  version: 18.0.0
   origversion: null
   status: newest
   summary: Upgrade all the things
@@ -793,15 +858,15 @@
   srcname: topgrade
   binname: topgrade
   visiblename: topgrade
-  version: 17.15.0
+  version: 18.0.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Upgrade all the things
 - repo: scoop
   subrepo: main
   binname: topgrade
   visiblename: topgrade
-  version: 17.17.0
+  version: 18.0.0
   origversion: null
   status: newest
   licenses:
@@ -810,7 +875,7 @@
   srcname: topgrade
   binname: topgrade
   visiblename: topgrade
-  version: 17.17.0
+  version: 18.0.0
   origversion: null
   status: newest
   summary: Upgrade all the things
@@ -1020,6 +1085,18 @@
     - ((MIT OR Apache-2.0) AND Unicode-3.0) AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND GPL-3.0 AND GPL-3.0-only AND MIT AND (MIT OR Apache-2.0) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND (Unlicense OR MIT) AND (Zlib OR Apache-2.0 OR MIT)
   categories:
     - Development/Debug
+- repo: terra_rawhide
+  srcname: topgrade
+  binname: rust-topgrade-devel
+  visiblename: rust-topgrade-devel
+  version: 16.0.4
+  origversion: 16.0.4-1.fcrawhide
+  status: legacy
+  summary: Upgrade all the things
+  licenses:
+    - ((MIT OR Apache-2.0) AND Unicode-DFS-2016) AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND GPL-3.0 AND MIT AND (MIT OR Apache-2.0) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND (Unlicense OR MIT)
+  categories:
+    - Unspecified
 - repo: terra_41
   srcname: rust-topgrade
   binname: rust-topgrade-debugsource
@@ -1118,18 +1195,6 @@
     - Unspecified
 - repo: terra_rawhide
   srcname: topgrade
-  binname: rust-topgrade-devel
-  visiblename: rust-topgrade-devel
-  version: 16.0.4
-  origversion: 16.0.4-1.fcrawhide
-  status: legacy
-  summary: Upgrade all the things
-  licenses:
-    - ((MIT OR Apache-2.0) AND Unicode-DFS-2016) AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND GPL-3.0 AND MIT AND (MIT OR Apache-2.0) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND (Unlicense OR MIT)
-  categories:
-    - Unspecified
-- repo: terra_rawhide
-  srcname: topgrade
   binname: topgrade-debugsource
   visiblename: topgrade-debugsource
   version: 16.0.4
@@ -1158,7 +1223,7 @@
   visiblename: rust-topgrade-debugsource
   version: 17.17.0
   origversion: 17.17.0-1.fcrawhide
-  status: newest
+  status: outdated
   summary: Debug sources for package rust-topgrade
   licenses:
     - ((MIT OR Apache-2.0) AND Unicode-3.0) AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND GPL-3.0 AND GPL-3.0-only AND MIT AND (MIT OR Apache-2.0) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND (Unlicense OR MIT) AND (Zlib OR Apache-2.0 OR MIT)
@@ -1170,7 +1235,7 @@
   visiblename: rust-topgrade-debugsource
   version: 17.17.0
   origversion: 17.17.0-1.fcrawhide
-  status: newest
+  status: outdated
   summary: Debug sources for package rust-topgrade
   licenses:
     - ((MIT OR Apache-2.0) AND Unicode-3.0) AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND GPL-3.0 AND GPL-3.0-only AND MIT AND (MIT OR Apache-2.0) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND (Unlicense OR MIT) AND (Zlib OR Apache-2.0 OR MIT)
@@ -1182,7 +1247,7 @@
   visiblename: topgrade
   version: 17.17.0
   origversion: 17.17.0-1.fcrawhide
-  status: newest
+  status: outdated
   summary: Upgrade all the things
   licenses:
     - ((MIT OR Apache-2.0) AND Unicode-3.0) AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND GPL-3.0 AND GPL-3.0-only AND MIT AND (MIT OR Apache-2.0) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND (Unlicense OR MIT) AND (Zlib OR Apache-2.0 OR MIT)
@@ -1194,7 +1259,7 @@
   visiblename: topgrade
   version: 17.17.0
   origversion: 17.17.0-1.fcrawhide
-  status: newest
+  status: outdated
   summary: Upgrade all the things
   licenses:
     - ((MIT OR Apache-2.0) AND Unicode-3.0) AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND GPL-3.0 AND GPL-3.0-only AND MIT AND (MIT OR Apache-2.0) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND (Unlicense OR MIT) AND (Zlib OR Apache-2.0 OR MIT)
@@ -1206,7 +1271,7 @@
   visiblename: topgrade-debuginfo
   version: 17.17.0
   origversion: 17.17.0-1.fcrawhide
-  status: newest
+  status: outdated
   summary: Debug information for package topgrade
   licenses:
     - ((MIT OR Apache-2.0) AND Unicode-3.0) AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND GPL-3.0 AND GPL-3.0-only AND MIT AND (MIT OR Apache-2.0) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND (Unlicense OR MIT) AND (Zlib OR Apache-2.0 OR MIT)
@@ -1218,7 +1283,7 @@
   visiblename: topgrade-debuginfo
   version: 17.17.0
   origversion: 17.17.0-1.fcrawhide
-  status: newest
+  status: outdated
   summary: Debug information for package topgrade
   licenses:
     - ((MIT OR Apache-2.0) AND Unicode-3.0) AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND GPL-3.0 AND GPL-3.0-only AND MIT AND (MIT OR Apache-2.0) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND (Unlicense OR MIT) AND (Zlib OR Apache-2.0 OR MIT)
@@ -1229,8 +1294,8 @@
   srcname: topgrade
   binname: topgrade
   visiblename: topgrade
-  version: 17.17.0
-  origversion: 17.17.0_1
+  version: 18.0.0
+  origversion: 18.0.0_1
   status: newest
   summary: Meta upgrade tool for pip, flatpak, your distro and everything else
   maintainers:
