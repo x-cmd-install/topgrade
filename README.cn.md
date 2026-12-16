@@ -30,8 +30,8 @@ x install topgrade
 
 评分最低的几项:
 
-- **Code-Review** (4/10) — Found 6/14 approved changesets -- score normalized to 4
 - **Packaging** (-1/10) — packaging workflow not detected
+- **Code-Review** (4/10) — Found 6/14 approved changesets -- score normalized to 4
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -47,22 +47,22 @@ x install topgrade
 
 ## 流行度
 
-- **Star**: 4,918 · **Fork**: 323 · **开放 issue**: 831 · **贡献者**: 332
+- **Star**: 4,920 · **Fork**: 324 · **开放 issue**: 831 · **贡献者**: 331
 
 ## 累计统计
 
-- **发布数**: 81 · **已合并 PR**: 1394 · **开放 PR**: 49 · **已关闭 issue**: 650 · **开放 issue**: 181 · **提交数**: 2593
+- **发布数**: 81 · **已合并 PR**: 1394 · **开放 PR**: 51 · **已关闭 issue**: 650 · **开放 issue**: 181 · **提交数**: 2593
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 2 | 53 | 24 | 10 | 10 | 44 |
-| last60d | 2026-10-16 | 8 | 111 | 28 | 26 | 16 | 97 |
-| 90d | 2026-09-16 | 12 | 159 | 28 | 49 | 19 | 155 |
-| last180d | 2026-06-18 | 19 | 303 | 36 | 98 | 51 | 343 |
-| 360d | 2025-12-20 | 30 | 585 | 39 | 170 | 82 | 626 |
-| last720d | 2024-12-25 | 43 | 898 | 46 | 321 | 118 | 976 |
+| 30d | 2026-11-16 | 2 | 46 | 26 | 8 | 10 | 44 |
+| last60d | 2026-10-17 | 7 | 110 | 29 | 24 | 16 | 97 |
+| 90d | 2026-09-17 | 12 | 158 | 30 | 48 | 19 | 155 |
+| last180d | 2026-06-19 | 19 | 303 | 38 | 98 | 51 | 343 |
+| 360d | 2025-12-21 | 30 | 584 | 41 | 170 | 82 | 626 |
+| last720d | 2024-12-26 | 43 | 898 | 48 | 321 | 118 | 976 |
 
 ## Release 资产
 
@@ -91,4 +91,4 @@ topgrade 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T19:55:36Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T16:00:19Z._
