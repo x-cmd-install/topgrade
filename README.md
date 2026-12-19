@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 4,925 · **Forks**: 324 · **Open issues**: 831 · **Contributors**: 331
+- **Stars**: 4,926 · **Forks**: 323 · **Open issues**: 831 · **Contributors**: 331
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 1394 · **Open PRs**: 51 · **Closed issues**: 650 · **Open issues**: 181 · **Commits**: 2593
+- **Releases**: 81 · **Merged PRs**: 1394 · **Open PRs**: 52 · **Closed issues**: 650 · **Open issues**: 181 · **Commits**: 2593
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 43 | 26 | 7 | 10 | 44 |
-| last60d | 2026-10-19 | 6 | 101 | 29 | 22 | 16 | 97 |
-| 90d | 2026-09-19 | 12 | 156 | 30 | 48 | 19 | 155 |
-| last180d | 2026-06-21 | 18 | 296 | 38 | 95 | 50 | 343 |
-| 360d | 2025-12-23 | 30 | 572 | 41 | 170 | 82 | 626 |
-| last720d | 2024-12-28 | 43 | 898 | 48 | 321 | 118 | 976 |
+| 30d | 2026-11-19 | 1 | 43 | 27 | 7 | 10 | 44 |
+| last60d | 2026-10-20 | 5 | 95 | 30 | 22 | 16 | 97 |
+| 90d | 2026-09-20 | 12 | 151 | 31 | 45 | 19 | 155 |
+| last180d | 2026-06-22 | 18 | 294 | 39 | 94 | 50 | 343 |
+| 360d | 2025-12-24 | 30 | 570 | 42 | 169 | 81 | 626 |
+| last720d | 2024-12-29 | 43 | 898 | 49 | 321 | 118 | 976 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for topgrade lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:05:22Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T06:24:39Z._
