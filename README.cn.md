@@ -30,8 +30,8 @@ x install topgrade
 
 评分最低的几项:
 
+- **Code-Review** (2/10) — Found 3/11 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (4/10) — Found 6/14 approved changesets -- score normalized to 4
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
@@ -42,27 +42,27 @@ x install topgrade
 ## 发布
 
 - **最新版本**: `v18.0.0` (2026-12-06)
-- **最近提交**: 2026-12-08
+- **最近提交**: 2026-12-19
 - **Release 含资产**: 13 个
 
 ## 流行度
 
-- **Star**: 4,926 · **Fork**: 323 · **开放 issue**: 831 · **贡献者**: 331
+- **Star**: 4,928 · **Fork**: 323 · **开放 issue**: 833 · **贡献者**: 331
 
 ## 累计统计
 
-- **发布数**: 81 · **已合并 PR**: 1394 · **开放 PR**: 52 · **已关闭 issue**: 650 · **开放 issue**: 181 · **提交数**: 2593
+- **发布数**: 81 · **已合并 PR**: 1399 · **开放 PR**: 47 · **已关闭 issue**: 650 · **开放 issue**: 183 · **提交数**: 2598
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 43 | 27 | 7 | 10 | 44 |
-| last60d | 2026-10-20 | 5 | 95 | 30 | 22 | 16 | 97 |
-| 90d | 2026-09-20 | 12 | 151 | 31 | 45 | 19 | 155 |
-| last180d | 2026-06-22 | 18 | 294 | 39 | 94 | 50 | 343 |
-| 360d | 2025-12-24 | 30 | 570 | 42 | 169 | 81 | 626 |
-| last720d | 2024-12-29 | 43 | 898 | 49 | 321 | 118 | 976 |
+| 30d | 2026-11-20 | 1 | 48 | 22 | 7 | 12 | 49 |
+| last60d | 2026-10-21 | 4 | 97 | 25 | 22 | 18 | 102 |
+| 90d | 2026-09-21 | 11 | 151 | 26 | 44 | 21 | 160 |
+| last180d | 2026-06-23 | 18 | 296 | 34 | 93 | 52 | 348 |
+| 360d | 2025-12-25 | 30 | 575 | 37 | 169 | 83 | 631 |
+| last720d | 2024-12-30 | 43 | 903 | 44 | 320 | 120 | 981 |
 
 ## Release 资产
 
@@ -91,4 +91,4 @@ topgrade 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T06:24:40Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T05:44:42Z._

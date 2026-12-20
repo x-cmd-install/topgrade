@@ -30,8 +30,8 @@ Overall score: **7.5 / 10**
 
 Lowest-scoring checks:
 
+- **Code-Review** (2/10) — Found 3/11 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
-- **Code-Review** (4/10) — Found 6/14 approved changesets -- score normalized to 4
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v18.0.0` (2026-12-06)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-19
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 4,926 · **Forks**: 323 · **Open issues**: 831 · **Contributors**: 331
+- **Stars**: 4,928 · **Forks**: 323 · **Open issues**: 833 · **Contributors**: 331
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 1394 · **Open PRs**: 52 · **Closed issues**: 650 · **Open issues**: 181 · **Commits**: 2593
+- **Releases**: 81 · **Merged PRs**: 1399 · **Open PRs**: 47 · **Closed issues**: 650 · **Open issues**: 183 · **Commits**: 2598
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 43 | 27 | 7 | 10 | 44 |
-| last60d | 2026-10-20 | 5 | 95 | 30 | 22 | 16 | 97 |
-| 90d | 2026-09-20 | 12 | 151 | 31 | 45 | 19 | 155 |
-| last180d | 2026-06-22 | 18 | 294 | 39 | 94 | 50 | 343 |
-| 360d | 2025-12-24 | 30 | 570 | 42 | 169 | 81 | 626 |
-| last720d | 2024-12-29 | 43 | 898 | 49 | 321 | 118 | 976 |
+| 30d | 2026-11-20 | 1 | 48 | 22 | 7 | 12 | 49 |
+| last60d | 2026-10-21 | 4 | 97 | 25 | 22 | 18 | 102 |
+| 90d | 2026-09-21 | 11 | 151 | 26 | 44 | 21 | 160 |
+| last180d | 2026-06-23 | 18 | 296 | 34 | 93 | 52 | 348 |
+| 360d | 2025-12-25 | 30 | 575 | 37 | 169 | 83 | 631 |
+| last720d | 2024-12-30 | 43 | 903 | 44 | 320 | 120 | 981 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for topgrade lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:24:39Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:44:41Z._
