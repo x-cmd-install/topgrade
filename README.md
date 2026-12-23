@@ -14,11 +14,11 @@ x install topgrade
 
 ## Code insight
 
-Total: **15,713** lines of code across **56** files in the top 5 languages.
+Total: **15,721** lines of code across **56** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 13,635 | 686 | 2,471 | 46 |
+| Rust | 13,643 | 686 | 2,474 | 46 |
 | Yaml | 1,783 | 9 | 10 | 1 |
 | Toml | 210 | 357 | 160 | 7 |
 | VimScript | 70 | 3 | 10 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v18.0.0` (2026-12-06)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-23
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 4,936 · **Forks**: 323 · **Open issues**: 835 · **Contributors**: 331
+- **Stars**: 4,941 · **Forks**: 323 · **Open issues**: 835 · **Contributors**: 331
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 1400 · **Open PRs**: 49 · **Closed issues**: 651 · **Open issues**: 184 · **Commits**: 2599
+- **Releases**: 81 · **Merged PRs**: 1401 · **Open PRs**: 50 · **Closed issues**: 651 · **Open issues**: 184 · **Commits**: 2600
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 49 | 24 | 7 | 13 | 35 |
-| last60d | 2026-10-23 | 4 | 97 | 27 | 21 | 19 | 95 |
-| 90d | 2026-09-23 | 10 | 150 | 28 | 44 | 20 | 151 |
-| last180d | 2026-06-25 | 18 | 296 | 36 | 92 | 51 | 339 |
-| 360d | 2025-12-27 | 30 | 574 | 39 | 170 | 84 | 624 |
-| last720d | 2025-01-01 | 43 | 904 | 46 | 321 | 119 | 982 |
+| 30d | 2026-11-23 | 1 | 42 | 25 | 6 | 12 | 36 |
+| last60d | 2026-10-24 | 4 | 96 | 28 | 21 | 18 | 96 |
+| 90d | 2026-09-24 | 10 | 151 | 29 | 44 | 20 | 152 |
+| last180d | 2026-06-26 | 18 | 295 | 37 | 92 | 51 | 340 |
+| 360d | 2025-12-28 | 30 | 575 | 40 | 169 | 84 | 625 |
+| last720d | 2025-01-02 | 43 | 905 | 47 | 320 | 119 | 983 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for topgrade lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:12:33Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:57:17Z._
