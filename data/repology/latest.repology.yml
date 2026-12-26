@@ -1,10 +1,12 @@
-- repo: crates_io
+- repo: aerynos
   srcname: topgrade
   visiblename: topgrade
   version: 18.0.0
   origversion: null
   status: newest
   summary: Upgrade all the things
+  licenses:
+    - GPL-3.0-or-later
 - repo: alpine_3_19
   subrepo: community
   srcname: topgrade
@@ -31,6 +33,18 @@
     - seanmcavoy@gmail.com
   licenses:
     - GPL-3.0-or-later
+- repo: freebsd
+  srcname: sysutils/topgrade
+  binname: topgrade
+  visiblename: sysutils/topgrade
+  version: 16.9.0
+  origversion: 16.9.0_7
+  status: outdated
+  summary: Tool for upgrade everything
+  maintainers:
+    - freebsd@scd-systems.net
+  categories:
+    - sysutils
 - repo: alpine_3_19
   subrepo: community
   srcname: topgrade
@@ -70,31 +84,32 @@
     - seanmcavoy@gmail.com
   licenses:
     - GPL-3.0-or-later
-- repo: aur
-  srcname: topgrade-git
-  binname: topgrade-git
-  visiblename: topgrade-git
-  version: 17.12.0.r1.gd81c460
-  origversion: 17.12.0.r1.gd81c460-1
-  status: rolling
+- repo: alpine_3_20
+  subrepo: community
+  srcname: topgrade
+  binname: topgrade
+  visiblename: topgrade
+  version: 14.0.1
+  origversion: 14.0.1-r0
+  status: outdated
+  summary: run upgrades of packages in OS and other package managers
+  maintainers:
+    - seanmcavoy@gmail.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: vaur
+  srcname: topgrade-bin
+  binname: topgrade-bin
+  visiblename: topgrade-bin
+  version: 18.0.0
+  origversion: 18.0.0-1
+  status: newest
   summary: Upgrade all the things
   maintainers:
-    - yochananmarqos@aur
+    - sintan@aur
+    - s34m@aur
   licenses:
-    - GPL-3.0-or-later
-- repo: alpine_3_20
-  subrepo: community
-  srcname: topgrade
-  binname: topgrade
-  visiblename: topgrade
-  version: 14.0.1
-  origversion: 14.0.1-r0
-  status: outdated
-  summary: run upgrades of packages in OS and other package managers
-  maintainers:
-    - seanmcavoy@gmail.com
-  licenses:
-    - GPL-3.0-or-later
+    - GPL3
 - repo: alpine_3_20
   subrepo: community
   srcname: topgrade
@@ -160,6 +175,13 @@
     - seanmcavoy@gmail.com
   licenses:
     - GPL-3.0-or-later
+- repo: homebrew
+  srcname: topgrade
+  visiblename: topgrade
+  version: 18.0.0
+  origversion: null
+  status: newest
+  summary: Upgrade all the things
 - repo: alpine_3_21
   subrepo: community
   srcname: topgrade
@@ -197,17 +219,6 @@
   summary: Fish completions for topgrade
   maintainers:
     - seanmcavoy@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: chimera
-  subrepo: user
-  srcname: topgrade
-  binname: topgrade
-  visiblename: topgrade
-  version: 17.8.0
-  origversion: 17.8.0-r0
-  status: outdated
-  summary: Multiple package-manager system updater
   licenses:
     - GPL-3.0-or-later
 - repo: alpine_3_21
@@ -288,6 +299,13 @@
     - seanmcavoy@gmail.com
   licenses:
     - GPL-3.0-or-later
+- repo: homebrew
+  srcname: topgrade
+  visiblename: topgrade
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Upgrade all the things
 - repo: alpine_3_23
   subrepo: community
   srcname: topgrade
@@ -325,17 +343,6 @@
   summary: run upgrades of packages in OS and other package managers (documentation)
   maintainers:
     - seanmcavoy@gmail.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: chimera
-  subrepo: user
-  srcname: topgrade
-  binname: topgrade-bashcomp
-  visiblename: topgrade-bashcomp
-  version: 17.8.0
-  origversion: 17.8.0-r0
-  status: outdated
-  summary: Multiple package-manager system updater (bash completions)
   licenses:
     - GPL-3.0-or-later
 - repo: alpine_3_23
@@ -416,6 +423,16 @@
     - seanmcavoy@gmail.com
   licenses:
     - GPL-3.0-or-later
+- repo: pacstall
+  srcname: topgrade-musl-bin
+  binname: topgrade-musl-bin
+  visiblename: topgrade-musl-bin
+  version: 16.0.4
+  origversion: 16.0.4-1
+  status: outdated
+  summary: Upgrades everything on your system
+  maintainers:
+    - oren@taumoda.com
 - repo: alpine_3_24
   subrepo: community
   srcname: topgrade
@@ -455,17 +472,6 @@
     - seanmcavoy@gmail.com
   licenses:
     - GPL-3.0-or-later
-- repo: chimera
-  subrepo: user
-  srcname: topgrade
-  binname: topgrade-fishcomp
-  visiblename: topgrade-fishcomp
-  version: 17.8.0
-  origversion: 17.8.0-r0
-  status: outdated
-  summary: Multiple package-manager system updater (fish completions)
-  licenses:
-    - GPL-3.0-or-later
 - repo: alpine_3_25
   subrepo: community
   srcname: topgrade
@@ -510,9 +516,9 @@
   srcname: topgrade
   binname: topgrade
   visiblename: topgrade
-  version: 17.17.0
-  origversion: 17.17.0-r0
-  status: outdated
+  version: 18.0.0
+  origversion: 18.0.0-r0
+  status: newest
   summary: run upgrades of packages in OS and other package managers
   maintainers:
     - seanmcavoy@gmail.com
@@ -523,9 +529,9 @@
   srcname: topgrade
   binname: topgrade-bash-completion
   visiblename: topgrade-bash-completion
-  version: 17.17.0
-  origversion: 17.17.0-r0
-  status: outdated
+  version: 18.0.0
+  origversion: 18.0.0-r0
+  status: newest
   summary: Bash completions for topgrade
   maintainers:
     - seanmcavoy@gmail.com
@@ -536,9 +542,9 @@
   srcname: topgrade
   binname: topgrade-doc
   visiblename: topgrade-doc
-  version: 17.17.0
-  origversion: 17.17.0-r0
-  status: outdated
+  version: 18.0.0
+  origversion: 18.0.0-r0
+  status: newest
   summary: run upgrades of packages in OS and other package managers (documentation)
   maintainers:
     - seanmcavoy@gmail.com
@@ -549,9 +555,9 @@
   srcname: topgrade
   binname: topgrade-fish-completion
   visiblename: topgrade-fish-completion
-  version: 17.17.0
-  origversion: 17.17.0-r0
-  status: outdated
+  version: 18.0.0
+  origversion: 18.0.0-r0
+  status: newest
   summary: Fish completions for topgrade
   maintainers:
     - seanmcavoy@gmail.com
@@ -562,9 +568,9 @@
   srcname: topgrade
   binname: topgrade-zsh-completion
   visiblename: topgrade-zsh-completion
-  version: 17.17.0
-  origversion: 17.17.0-r0
-  status: outdated
+  version: 18.0.0
+  origversion: 18.0.0-r0
+  status: newest
   summary: Zsh completions for topgrade
   maintainers:
     - seanmcavoy@gmail.com
@@ -608,6 +614,51 @@
     - s34m@aur
   licenses:
     - GPL3
+- repo: aur
+  srcname: topgrade-git
+  binname: topgrade-git
+  visiblename: topgrade-git
+  version: 17.12.0.r1.gd81c460
+  origversion: 17.12.0.r1.gd81c460-1
+  status: rolling
+  summary: Upgrade all the things
+  maintainers:
+    - yochananmarqos@aur
+  licenses:
+    - GPL-3.0-or-later
+- repo: chimera
+  subrepo: user
+  srcname: topgrade
+  binname: topgrade
+  visiblename: topgrade
+  version: 17.8.0
+  origversion: 17.8.0-r0
+  status: outdated
+  summary: Multiple package-manager system updater
+  licenses:
+    - GPL-3.0-or-later
+- repo: chimera
+  subrepo: user
+  srcname: topgrade
+  binname: topgrade-bashcomp
+  visiblename: topgrade-bashcomp
+  version: 17.8.0
+  origversion: 17.8.0-r0
+  status: outdated
+  summary: Multiple package-manager system updater (bash completions)
+  licenses:
+    - GPL-3.0-or-later
+- repo: chimera
+  subrepo: user
+  srcname: topgrade
+  binname: topgrade-fishcomp
+  visiblename: topgrade-fishcomp
+  version: 17.8.0
+  origversion: 17.8.0-r0
+  status: outdated
+  summary: Multiple package-manager system updater (fish completions)
+  licenses:
+    - GPL-3.0-or-later
 - repo: chimera
   subrepo: user
   srcname: topgrade
@@ -637,6 +688,13 @@
   origversion: null
   status: newest
   summary: Topgrade is a cli program update utility
+- repo: crates_io
+  srcname: topgrade
+  visiblename: topgrade
+  version: 18.0.0
+  origversion: null
+  status: newest
+  summary: Upgrade all the things
 - repo: exherbo
   subrepo: keruspe
   srcname: sys-apps/topgrade
@@ -649,39 +707,13 @@
     - fallback-mnt-exherbo@repology
   categories:
     - sys-apps
-- repo: freebsd
-  srcname: sysutils/topgrade
-  binname: topgrade
-  visiblename: sysutils/topgrade
-  version: 16.9.0
-  origversion: 16.9.0_6
-  status: outdated
-  summary: Tool for upgrade everything
-  maintainers:
-    - freebsd@scd-systems.net
-  categories:
-    - sysutils
-- repo: homebrew
-  srcname: topgrade
-  visiblename: topgrade
-  version: 18.0.0
-  origversion: null
-  status: newest
-  summary: Upgrade all the things
-- repo: homebrew
-  srcname: topgrade
-  visiblename: topgrade
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Upgrade all the things
 - repo: macports
   srcname: sysutils/topgrade
   binname: topgrade
   visiblename: topgrade
-  version: 17.8.0
+  version: 18.0.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Upgrade all the things
   maintainers:
     - nomaintainer@macports.org
@@ -694,9 +726,9 @@
   srcname: topgrade
   binname: topgrade
   visiblename: topgrade
-  version: 17.16.0
-  origversion: 17.16.0-1
-  status: outdated
+  version: 18.0.0
+  origversion: 18.0.0-1
+  status: newest
   summary: Upgrade all the things
   licenses:
     - GPL-3.0-or-later
@@ -826,9 +858,9 @@
     - topgrade-debuginfo
     - topgrade-debugsource
   visiblename: topgrade
-  version: 17.16.0
-  origversion: 17.16.0-1.1
-  status: outdated
+  version: 18.0.0
+  origversion: 18.0.0-1.1
+  status: newest
   summary: Upgrade all the things
   licenses:
     - GPL-3.0-only
@@ -838,16 +870,6 @@
   srcname: topgrade-bin
   binname: topgrade-bin
   visiblename: topgrade-bin
-  version: 16.0.4
-  origversion: 16.0.4-1
-  status: outdated
-  summary: Upgrades everything on your system
-  maintainers:
-    - oren@taumoda.com
-- repo: pacstall
-  srcname: topgrade-musl-bin
-  binname: topgrade-musl-bin
-  visiblename: topgrade-musl-bin
   version: 16.0.4
   origversion: 16.0.4-1
   status: outdated
@@ -1085,18 +1107,6 @@
     - ((MIT OR Apache-2.0) AND Unicode-3.0) AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND GPL-3.0 AND GPL-3.0-only AND MIT AND (MIT OR Apache-2.0) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND (Unlicense OR MIT) AND (Zlib OR Apache-2.0 OR MIT)
   categories:
     - Development/Debug
-- repo: terra_rawhide
-  srcname: topgrade
-  binname: rust-topgrade-devel
-  visiblename: rust-topgrade-devel
-  version: 16.0.4
-  origversion: 16.0.4-1.fcrawhide
-  status: legacy
-  summary: Upgrade all the things
-  licenses:
-    - ((MIT OR Apache-2.0) AND Unicode-DFS-2016) AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND GPL-3.0 AND MIT AND (MIT OR Apache-2.0) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND (Unlicense OR MIT)
-  categories:
-    - Unspecified
 - repo: terra_41
   srcname: rust-topgrade
   binname: rust-topgrade-debugsource
@@ -1195,6 +1205,18 @@
     - Unspecified
 - repo: terra_rawhide
   srcname: topgrade
+  binname: rust-topgrade-devel
+  visiblename: rust-topgrade-devel
+  version: 16.0.4
+  origversion: 16.0.4-1.fcrawhide
+  status: legacy
+  summary: Upgrade all the things
+  licenses:
+    - ((MIT OR Apache-2.0) AND Unicode-DFS-2016) AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND GPL-3.0 AND MIT AND (MIT OR Apache-2.0) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND (Unlicense OR MIT)
+  categories:
+    - Unspecified
+- repo: terra_rawhide
+  srcname: topgrade
   binname: topgrade-debugsource
   visiblename: topgrade-debugsource
   version: 16.0.4
@@ -1289,6 +1311,31 @@
     - ((MIT OR Apache-2.0) AND Unicode-3.0) AND (0BSD OR MIT OR Apache-2.0) AND (Apache-2.0 OR BSL-1.0) AND (Apache-2.0 OR MIT) AND (Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT) AND GPL-3.0 AND GPL-3.0-only AND MIT AND (MIT OR Apache-2.0) AND (MIT OR Zlib OR Apache-2.0) AND MPL-2.0 AND (Unlicense OR MIT) AND (Zlib OR Apache-2.0 OR MIT)
   categories:
     - Development/Debug
+- repo: vaur
+  srcname: topgrade
+  binname: topgrade
+  visiblename: topgrade
+  version: 18.0.0
+  origversion: 18.0.0-1
+  status: newest
+  summary: Upgrade all the things
+  maintainers:
+    - yochananmarqos@aur
+    - s34m@aur
+  licenses:
+    - GPL-3.0-or-later
+- repo: vaur
+  srcname: topgrade-git
+  binname: topgrade-git
+  visiblename: topgrade-git
+  version: 17.12.0.r1.gd81c460
+  origversion: 17.12.0.r1.gd81c460-1
+  status: rolling
+  summary: Upgrade all the things
+  maintainers:
+    - yochananmarqos@aur
+  licenses:
+    - GPL-3.0-or-later
 - repo: void_x86_64
   subrepo: x86_64
   srcname: topgrade
