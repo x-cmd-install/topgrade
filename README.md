@@ -14,11 +14,11 @@ x install topgrade
 
 ## Code insight
 
-Total: **16,118** lines of code across **56** files in the top 5 languages.
+Total: **16,143** lines of code across **56** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 13,642 | 687 | 2,475 | 46 |
+| Rust | 13,667 | 691 | 2,477 | 46 |
 | Yaml | 2,179 | 9 | 10 | 1 |
 | Toml | 212 | 360 | 160 | 7 |
 | VimScript | 70 | 3 | 10 | 1 |
@@ -26,13 +26,13 @@ Total: **16,118** lines of code across **56** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **7.6 / 10**
+Overall score: **7.8 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (4/10) — Found 5/11 approved changesets -- score normalized to 4
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v18.0.0` (2026-12-06)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-29
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 4,968 · **Forks**: 325 · **Open issues**: 848 · **Contributors**: 334
+- **Stars**: 4,972 · **Forks**: 326 · **Open issues**: 848 · **Contributors**: 335
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 1411 · **Open PRs**: 54 · **Closed issues**: 655 · **Open issues**: 193 · **Commits**: 2610
+- **Releases**: 81 · **Merged PRs**: 1416 · **Open PRs**: 49 · **Closed issues**: 656 · **Open issues**: 192 · **Commits**: 2615
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 1 | 44 | 28 | 8 | 21 | 34 |
-| last60d | 2026-10-30 | 4 | 97 | 31 | 23 | 28 | 95 |
-| 90d | 2026-09-30 | 9 | 154 | 33 | 42 | 30 | 154 |
-| last180d | 2026-07-02 | 18 | 301 | 41 | 94 | 60 | 345 |
-| 360d | 2026-01-03 | 30 | 576 | 44 | 172 | 92 | 625 |
-| last720d | 2025-01-08 | 43 | 915 | 51 | 323 | 126 | 993 |
+| 30d | 2026-11-30 | 1 | 43 | 23 | 9 | 20 | 39 |
+| last60d | 2026-10-31 | 4 | 102 | 26 | 24 | 27 | 100 |
+| 90d | 2026-10-01 | 9 | 158 | 28 | 40 | 29 | 159 |
+| last180d | 2026-07-03 | 18 | 306 | 36 | 94 | 59 | 350 |
+| 360d | 2026-01-04 | 30 | 581 | 39 | 173 | 91 | 630 |
+| last720d | 2025-01-09 | 43 | 920 | 46 | 324 | 125 | 998 |
 
 ## Release assets
 
@@ -82,6 +82,18 @@ Lowest-scoring checks:
 | [topgrade_18.0.0_arm64.deb](https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade_18.0.0_arm64.deb) | 4.0 MiB | `runtime/deb/arm64` |
 | [topgrade_18.0.0_armhf.deb](https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade_18.0.0_armhf.deb) | 3.9 MiB | `runtime/deb/armhf` |
 
+## Distribution status
+
+Reported by **112** distros on [repology.org](https://repology.org/project/topgrade). **23** are ✅ on the latest upstream release, **74** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `18.0.0` | ✅ latest |
+| Nix unstable | `18.0.0` | ✅ latest |
+| Void | `18.0.0` | ✅ latest |
+| Alpine edge | `18.0.0` | ✅ latest |
+| openSUSE Tumbleweed | `18.0.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for topgrade lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `topgrade` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -91,4 +103,4 @@ Install metadata for topgrade lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:48:02Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:19:50Z._
