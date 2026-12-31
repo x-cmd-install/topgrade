@@ -14,11 +14,11 @@ x install topgrade
 
 ## Code insight
 
-Total: **16,143** lines of code across **56** files in the top 5 languages.
+Total: **16,139** lines of code across **56** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 13,667 | 691 | 2,477 | 46 |
+| Rust | 13,663 | 691 | 2,477 | 46 |
 | Yaml | 2,179 | 9 | 10 | 1 |
 | Toml | 212 | 360 | 160 | 7 |
 | VimScript | 70 | 3 | 10 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v18.0.0` (2026-12-06)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 - **Assets in release**: 13
 
 ## Popularity
 
-- **Stars**: 4,972 · **Forks**: 326 · **Open issues**: 848 · **Contributors**: 335
+- **Stars**: 4,974 · **Forks**: 325 · **Open issues**: 849 · **Contributors**: 336
 
 ## Totals (cumulative)
 
-- **Releases**: 81 · **Merged PRs**: 1416 · **Open PRs**: 49 · **Closed issues**: 656 · **Open issues**: 192 · **Commits**: 2615
+- **Releases**: 81 · **Merged PRs**: 1417 · **Open PRs**: 50 · **Closed issues**: 656 · **Open issues**: 193 · **Commits**: 2616
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 43 | 23 | 9 | 20 | 39 |
-| last60d | 2026-10-31 | 4 | 102 | 26 | 24 | 27 | 100 |
-| 90d | 2026-10-01 | 9 | 158 | 28 | 40 | 29 | 159 |
-| last180d | 2026-07-03 | 18 | 306 | 36 | 94 | 59 | 350 |
-| 360d | 2026-01-04 | 30 | 581 | 39 | 173 | 91 | 630 |
-| last720d | 2025-01-09 | 43 | 920 | 46 | 324 | 125 | 998 |
+| 30d | 2026-12-01 | 1 | 43 | 22 | 8 | 20 | 40 |
+| last60d | 2026-11-01 | 4 | 103 | 27 | 24 | 27 | 101 |
+| 90d | 2026-10-02 | 9 | 157 | 29 | 40 | 30 | 160 |
+| last180d | 2026-07-04 | 18 | 305 | 36 | 94 | 59 | 351 |
+| 360d | 2026-01-05 | 30 | 579 | 40 | 172 | 92 | 631 |
+| last720d | 2025-01-10 | 43 | 921 | 47 | 324 | 126 | 998 |
 
 ## Release assets
 
@@ -103,4 +103,4 @@ Install metadata for topgrade lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:19:50Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:29:02Z._
