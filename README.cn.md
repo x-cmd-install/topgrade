@@ -14,19 +14,19 @@ x install topgrade
 
 ## 代码洞察
 
-合计: **16,139** 行代码（覆盖前 5 种语言、共 **56** 个文件）。
+合计: **16,300** 行代码（覆盖前 5 种语言、共 **56** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 13,663 | 691 | 2,477 | 46 |
-| Yaml | 2,179 | 9 | 10 | 1 |
+| Rust | 13,780 | 701 | 2,494 | 46 |
+| Yaml | 2,223 | 9 | 10 | 1 |
 | Toml | 212 | 360 | 160 | 7 |
 | VimScript | 70 | 3 | 10 | 1 |
 | Sh | 6 | 2 | 2 | 1 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **7.8 / 10**
+总评分: **7.7 / 10**
 
 评分最低的几项:
 
@@ -42,27 +42,27 @@ x install topgrade
 ## 发布
 
 - **最新版本**: `v18.0.0` (2026-12-06)
-- **最近提交**: 2026-12-30
+- **最近提交**: 2026-12-31
 - **Release 含资产**: 13 个
 
 ## 流行度
 
-- **Star**: 4,974 · **Fork**: 325 · **开放 issue**: 849 · **贡献者**: 336
+- **Star**: 4,974 · **Fork**: 324 · **开放 issue**: 849 · **贡献者**: 336
 
 ## 累计统计
 
-- **发布数**: 81 · **已合并 PR**: 1417 · **开放 PR**: 50 · **已关闭 issue**: 656 · **开放 issue**: 193 · **提交数**: 2616
+- **发布数**: 81 · **已合并 PR**: 1421 · **开放 PR**: 46 · **已关闭 issue**: 658 · **开放 issue**: 191 · **提交数**: 2620
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 1 | 43 | 22 | 8 | 20 | 40 |
-| last60d | 2026-11-01 | 4 | 103 | 27 | 24 | 27 | 101 |
-| 90d | 2026-10-02 | 9 | 157 | 29 | 40 | 30 | 160 |
-| last180d | 2026-07-04 | 18 | 305 | 36 | 94 | 59 | 351 |
-| 360d | 2026-01-05 | 30 | 579 | 40 | 172 | 92 | 631 |
-| last720d | 2025-01-10 | 43 | 921 | 47 | 324 | 126 | 998 |
+| 30d | 2026-12-02 | 1 | 44 | 18 | 10 | 17 | 44 |
+| last60d | 2026-11-02 | 4 | 105 | 23 | 26 | 24 | 105 |
+| 90d | 2026-10-03 | 8 | 161 | 25 | 42 | 28 | 164 |
+| last180d | 2026-07-05 | 18 | 306 | 32 | 96 | 57 | 355 |
+| 360d | 2026-01-06 | 30 | 583 | 36 | 174 | 90 | 635 |
+| last720d | 2025-01-11 | 43 | 925 | 43 | 326 | 124 | 1002 |
 
 ## Release 资产
 
@@ -82,18 +82,6 @@ x install topgrade
 | [topgrade_18.0.0_arm64.deb](https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade_18.0.0_arm64.deb) | 4.0 MiB | `runtime/deb/arm64` |
 | [topgrade_18.0.0_armhf.deb](https://github.com/topgrade-rs/topgrade/releases/download/v18.0.0/topgrade_18.0.0_armhf.deb) | 3.9 MiB | `runtime/deb/armhf` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/topgrade) 上共有 **112** 个发行版报告此项目。**23** 个 ✅ 已是最新上游版本，**74** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `18.0.0` | ✅ latest |
-| Nix unstable | `18.0.0` | ✅ latest |
-| Void | `18.0.0` | ✅ latest |
-| Alpine edge | `18.0.0` | ✅ latest |
-| openSUSE Tumbleweed | `18.0.0` | ✅ latest |
-
 ## 改进这些数据
 
 topgrade 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `topgrade` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -103,4 +91,4 @@ topgrade 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261231.yml` · 2026-12-31T07:29:03Z._
+_数据快照: `data/card/270101.yml` · 2027-01-01T08:08:28Z._
